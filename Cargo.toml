@@ -52,10 +52,6 @@ version = "0.1.0"
 path = "repl"
 version = "0.1.1"
 
-[workspace.dependencies.anydb_mariadb_server]
-path = "server"
-version = "0.1.1"
-
 [workspace.dependencies.anydb_mariadb_sysview]
 path = "sysview"
 version = "0.1.1"
